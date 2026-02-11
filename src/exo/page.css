@@ -1,0 +1,23 @@
+/* --- MaPageWeb.css --- */
+
+/* 1️⃣ Toujours étirer la page sur toute la hauteur */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* 2️⃣ Conteneur principal qui remplit toute la page */
+.page-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh; /* toute la hauteur de la fenêtre */
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* 3️⃣ Le contenu principal prend toute la place restante entre header et footer */
+.main-content {
+  flex: 1;
+  padding: 40px 20px;
+  background-color: #f4f4f4;
+}
